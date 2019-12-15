@@ -1,6 +1,6 @@
 # CHRISTMAS LIGHTS
 Сделал гирлянду на новогоднюю ёлку своими руками на основе светодиодной управляемой ленты WS2812 под управлением Arduino NANO
-[![Видео](https://github.com/dbprof/christmas-lights/blob/master/video.png)](https://youtu.be/SfWyWduKwF0)
+[![Видео](https://github.com/dbprof/chrismas-lights/blob/master/video.png)](https://youtu.be/SfWyWduKwF0)
 
 Для сборки использовались элементы:
 * 1 х Управляемая черная светодиодная лента WS2812B
@@ -19,4 +19,4 @@ https://ru.aliexpress.com/item/32788154698.html
 https://ru.aliexpress.com/item/32950445493.html
 
 Схема подключения:
-![Схема подключения](https://github.com/dbprof/christmas-lights/blob/master/schema.png)
+![Схема подключения](https://github.com/dbprof/chrismas-lights/blob/master/schema.png)
